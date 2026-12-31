@@ -23,7 +23,7 @@ This is a standalone project with its own git repository, located alongside the 
 ### Prerequisites
 
 - [mise](https://mise.jdx.dev) for tool version management
-- Go 1.25.1 (managed by mise)
+- Go (version set by `go.mod` and mise)
 - just task runner (managed by mise)
 
 ### Setup
